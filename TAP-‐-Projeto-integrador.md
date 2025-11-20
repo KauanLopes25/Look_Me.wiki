@@ -24,3 +24,76 @@ O sistema é uma aplicação web, com o objetivo de realizar o cadastro de anima
 - Item 4 - Realizar pedidos de adoção: Enviar um pedido de adoção para o responsável pelo animal e acompanhar o status do pedido.
 - Item 5 - Gerenciar pedidos de adoção: Monitorar pedidos de adoção que o usuário recebe caso tenha registrado um animal 
 
+## 4. Equipe do projeto
+
+Nome | Função/Responsabilidades 
+-- | -- 
+Luana M. Lopes Bomfim | Estruturação do Banco de Dados 
+Marcelo Vieira | Desenvolvimento Front-End
+Kauan Lopes | Desenvolvimento Back-End
+
+**Gerente do Projeto:** Não definido formalmente — coordenação compartilhada entre os integrantes
+
+**Patrocinador:** SENAI Jandira
+
+## 5. Premissas e Restrições
+
+### Premissas
+
+- A aplicação utilizará ferramentas e serviços gratuitos.
+
+- Todos os integrantes contribuirão conforme suas funções definidas.
+
+- A comunicação da equipe ocorrerá por meios digitais (ex.: WhatsApp, GitHub).
+
+### Restrições
+
+- Zero orçamento disponível.
+
+- Prazo máximo de 3 semanas para conclusão.
+
+- Escopo limitado a funcionalidades essenciais.
+
+- Hospedagem obrigatoriamente gratuita.
+
+## 6. Entregáveis
+
+- Banco de dados estruturado e documentado.
+
+- Back-End funcional com API REST.
+
+- Front-End responsivo e integrado à API.
+
+- Sistema publicado em ambiente gratuito.
+
+- Código organizado no GitHub.
+
+- Documento final do Projeto Integrador.
+
+## 7. Marcos do projeto
+| Marcos                               | Previsão          |
+|--------------------------------------|--------------------|
+| Modelagem do Banco de Dados          | Semana 1           |
+| Estrutura da API e CRUDs básicos     | Semana 1           |
+| Desenvolvimento das telas principais | Semana 2           |
+| Integração Front-End + Back-End      | Semana 2           |
+| Testes gerais e correções            | Semana 3           |
+| Deploy do projeto                    | Semana 3           |
+| Entrega e apresentação final         | Semana 3           |
+
+## 8. Previsão de riscos do projeto
+
+| Risco                                        | Impacto | Probabilidade | Mitigação                                                         |
+|----------------------------------------------|---------|---------------|-------------------------------------------------------------------|
+| Falta de tempo para concluir o escopo        | Alto    | Médio         | Divisão clara de tarefas e acompanhamento diário.                 |
+| Falta de experiência em alguma tecnologia    | Médio   | Alto          | Estudo rápido em documentações oficiais e divisão de tarefas.     |
+| Falhas de comunicação entre os membros       | Alto    | Médio         | Reuniões rápidas e alinhamentos frequentes no grupo.              |
+
+## 9. Orçamento do projeto
+
+Como o projeto possui custo zero, o fluxo de caixa é composto exclusivamente por:
+
+Entradas: Sem entradas financeiras, apenas recursos oferecidos pela escola.
+
+Saídas: Zero, pois somente ferramentas gratuitas serão utilizadas.
+
